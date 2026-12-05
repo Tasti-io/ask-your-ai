@@ -1,0 +1,8 @@
+{
+  "name": "ask-your-ai",
+  "version": "1.0.0",
+  "description": "Adds a \"Not sure it fits? Ask your AI.\" block to your website: ChatGPT and Claude buttons with an honest fit-check question already typed in, plus an llms.txt facts page if you don't have one.",
+  "author": { "name": "Yuriy Romanyuk", "url": "https://github.com/Tasti-io" },
+  "homepage": "https://github.com/Tasti-io/ask-your-ai",
+  "license": "MIT"
+}

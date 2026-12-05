@@ -1,0 +1,11 @@
+{
+  "name": "tasti",
+  "owner": { "name": "Tasti.io" },
+  "plugins": [
+    {
+      "name": "ask-your-ai",
+      "source": "./",
+      "description": "Add an honest \"Ask ChatGPT / Ask Claude\" fit-check block and an llms.txt facts page to any website."
+    }
+  ]
+}

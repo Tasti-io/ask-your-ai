@@ -1,0 +1,13 @@
+{
+  "name": "ask-your-ai",
+  "version": "1.0.0",
+  "description": "A drop-in \"Not sure it fits? Ask your AI.\" block: one click opens ChatGPT or Claude with an honest question about your product already typed in.",
+  "main": "ask-your-ai.js",
+  "files": ["ask-your-ai.js", "INSTALL.md", "prompt.md"],
+  "scripts": { "build": "node build.mjs" },
+  "keywords": ["chatgpt", "claude", "llms.txt", "aeo", "ai-search", "web-component", "conversion"],
+  "homepage": "https://github.com/Tasti-io/ask-your-ai",
+  "repository": { "type": "git", "url": "https://github.com/Tasti-io/ask-your-ai.git" },
+  "author": "Yuriy Romanyuk (Tasti.io)",
+  "license": "MIT"
+}

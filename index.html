@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ask-your-ai demo</title>
+<meta name="description" content="A drop-in &quot;Not sure it fits? Ask your AI.&quot; block: one click opens ChatGPT or Claude with an honest question about your product already typed in.">
+<style>
+:root{color-scheme:light dark;--bg:#f6f8f7;--fg:#12201d;--muted:#5d6e6a;--card:#fff;--line:#dfe7e5}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1514;--fg:#e8efed;--muted:#9aaba7;--card:#161e1c;--line:#26312e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 16px 64px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 32px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:0 0 22px}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 14px}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;font-size:13px;line-height:1.5}
+a{color:#14a38b}
+</style>
+<script src="./ask-your-ai.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Let visitors ask their own AI if you fit.</h1>
+  <p class="sub">A drop-in block for any website. One click opens ChatGPT or Claude with an honest question already typed in: the assistant reads your facts page, asks the visitor a few questions, then gives a straight verdict, including when you're not a fit.</p>
+
+  <section>
+    <h2>Card</h2>
+    <ask-your-ai product="Tasti Desk" audience="my business" facts="https://desk.tasti.io/llms.txt" site="https://desk.tasti.io"
+      price="$149 per location a month for 1 to 5 locations, 30-day free trial" placement="demo-card"></ask-your-ai>
+  </section>
+
+  <section>
+    <h2>Pill, for the hero</h2>
+    <ask-your-ai variant="pill" product="Tasti Desk" facts="https://desk.tasti.io/llms.txt" site="https://desk.tasti.io" placement="demo-pill"></ask-your-ai>
+  </section>
+
+  <section>
+    <h2>Add it to your site</h2>
+<pre>&lt;script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.0.0/ask-your-ai.js" defer&gt;&lt;/script&gt;
+
+&lt;ask-your-ai product="Your product" facts="https://you.example/llms.txt"&gt;&lt;/ask-your-ai&gt;</pre>
+    <p>Or tell your AI coding assistant: <em>"Add ask-your-ai to my site following https://github.com/Tasti-io/ask-your-ai/blob/main/INSTALL.md"</em>.</p>
+    <p><a href="https://github.com/Tasti-io/ask-your-ai">Source on GitHub</a> · MIT · Made by <a href="https://tasti.io">Tasti</a></p>
+  </section>
+</main>
+</body>
+</html>

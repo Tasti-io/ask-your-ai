@@ -1,0 +1,24 @@
+# Acme Scheduler
+
+> Staff scheduling for independent restaurants and cafés with 1 to 5 locations. Builds the weekly
+> schedule from sales and availability, and finds cover by SMS when someone calls in sick.
+
+## What it does
+- Builds next week's schedule in about a minute from last weeks' sales and staff availability
+- Texts available staff when a shift needs cover; first "yes" gets the shift
+- Exports hours for payroll
+
+## Price
+- $49 per location per month. 14-day free trial, no card needed.
+
+## Works with
+- POS: Square, Clover (others on request)
+- Payroll export: CSV
+
+## It's not a fit if
+- You have more than 5 locations or need union rules
+- You don't use a POS at all
+
+## Start
+- Sign up: https://acme.example/start
+- Contact: hello@acme.example
