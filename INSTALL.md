@@ -20,6 +20,9 @@ The assistant answers from what it can read, so the block points it at one plain
   from the site itself, and serve it at `/llms.txt` (in Next.js: `public/llms.txt`; in most static sites:
   the web root). Show the user the file before you finish and ask them to confirm the facts.
 - A "who it's not for" line matters: it is what makes the assistant's verdict credible.
+- **Wix, Squarespace and other hosted builders** can't serve a file at `/llms.txt`. Make an ordinary page
+  instead (for example `/facts`, it can stay out of the menu) with the same five parts in plain text, and
+  point `facts` at it. Any page the assistant can read works.
 
 ## 3. Add the block
 
@@ -38,6 +41,9 @@ Pick the snippet that matches the stack.
   price="$49 a month, 14-day free trial">
 </ask-your-ai>
 ```
+
+**Wix:** Add → Embed Code → Embed HTML, paste the snippet above (script and tag together), then resize the
+box to fit. Squarespace: a Code block. The buttons open the assistant in a new tab from inside the embed.
 
 **React / Next.js:** load the script once (Next.js: `<Script src="..." strategy="afterInteractive" />` in
 the layout), then render `<ask-your-ai product="..." facts="..." />` where it should appear. In TypeScript

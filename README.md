@@ -25,6 +25,15 @@ Paste this into Claude Code, Cursor, Codex, Copilot or ChatGPT inside your proje
 Add ask-your-ai to my site following https://github.com/Tasti-io/ask-your-ai/blob/main/INSTALL.md
 ```
 
+**No developer, site on Wix, Squarespace or WordPress?** Paste this into ChatGPT or Claude instead, with your
+website address:
+
+```text
+Read https://github.com/Tasti-io/ask-your-ai/blob/main/INSTALL.md and my site https://YOUR-SITE.
+Write the ask-your-ai snippet for my business and the text of my facts page, then tell me step by step
+where to paste each one on my website builder.
+```
+
 [INSTALL.md](INSTALL.md) is written for coding assistants: it checks your product facts, creates an
 `llms.txt` if you have none (and asks you to confirm it), adds the block in two places, wires the click
 event to your analytics and tests the links.
