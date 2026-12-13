@@ -125,7 +125,7 @@ the visitor and the assistant they already use.
 ### Inside the element
 
 ```mermaid
-flowchart LR
+flowchart TD
     subgraph attrs[Attributes]
       P[product, audience,<br/>facts, site, price]
       C[prompt]
