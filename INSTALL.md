@@ -47,7 +47,8 @@ box to fit. Squarespace: a Code block. The buttons open the assistant in a new t
 
 **React / Next.js:** load the script once (Next.js: `<Script src="..." strategy="afterInteractive" />` in
 the layout), then render `<ask-your-ai product="..." facts="..." />` where it should appear. In TypeScript
-add the declaration from `examples/react.tsx` so JSX accepts the tag. If the project prefers no external
+add the declaration from `examples/react.tsx` so JSX accepts the tag (or copy `ask-your-ai.d.ts` from the root of
+this repository, which also types the click event). If the project prefers no external
 script, copy `ask-your-ai.js` into the project's public folder and load it from there.
 
 **Placement:** put the compact version right under the main call to action in the hero
