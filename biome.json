@@ -33,6 +33,12 @@
       "preset": "recommended",
       "suspicious": {
         "noEmptyBlockStatements": "off"
+      },
+      "style": {
+        "noDescendingSpecificity": "off"
+      },
+      "complexity": {
+        "noImportantStyles": "off"
       }
     }
   }
