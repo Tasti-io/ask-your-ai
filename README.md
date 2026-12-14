@@ -72,7 +72,7 @@ Then just say "add ask your AI buttons to my site".
 ## Install by hand
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.0.0/ask-your-ai.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.1.0/ask-your-ai.js" defer></script>
 
 <ask-your-ai
   product="Acme Scheduler"
@@ -88,7 +88,7 @@ card near pricing or the FAQ; two placements are enough.
 **React and Next.js:** load the script once, then render the tag. See [examples/react.tsx](examples/react.tsx).
 
 ```tsx
-<Script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.0.0/ask-your-ai.js" strategy="afterInteractive" />
+<Script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.1.0/ask-your-ai.js" strategy="afterInteractive" />
 <ask-your-ai variant="pill" placement="hero" product="Acme Scheduler" facts="https://acme.example/llms.txt" />
 ```
 
@@ -251,7 +251,7 @@ word for word in sync.
 <details>
 <summary><b>Pinned CDN tags, never <code>@latest</code></b></summary>
 
-Snippets point at `@v1.0.0`, not at a branch or `@latest`. A script on someone else's site must not change
+Snippets point at a version tag (`@v1.1.0`), not at a branch or `@latest`. A script on someone else's site must not change
 under them: jsDelivr serves a tag's files immutably, so a site gets exactly the bytes it tested until it
 chooses to upgrade. That is also why the v1.0.0 tag is never moved, and why this repository checks every
 build against the untouched v1.0.0 file (below).
@@ -337,19 +337,17 @@ ask-your-ai.d.ts  built types, committed
 
 ### Releasing
 
-A release is a git tag; jsDelivr serves tags directly. After merging, tagging `v1.1.0` makes the new build
-available at:
+A release is a git tag; jsDelivr serves tags directly. The current release is `v1.1.0`:
 
 ```
 https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.1.0/ask-your-ai.js
 ```
 
-Existing `@v1.0.0` URLs keep serving the original file. Update the snippets in this README, INSTALL.md,
-examples/react.tsx and the demo page's `CDN` constant in the same change as the tag.
+Existing `@v1.0.0` URLs keep serving the original file, byte for byte.
 
 ## Changelog
 
-### 1.1.0 (on `main`, not tagged yet)
+### 1.1.0 (2026-12-13)
 
 Same element, same attributes, same event, same markup: sites on v1.0.0 can switch with no other change.
 

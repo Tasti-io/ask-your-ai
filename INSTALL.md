@@ -31,7 +31,7 @@ Pick the snippet that matches the stack.
 **Any site (plain HTML, WordPress, Webflow, Shopify, Squarespace "code block"):**
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.0.0/ask-your-ai.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.1.0/ask-your-ai.js" defer></script>
 
 <ask-your-ai
   product="Acme Scheduler"

@@ -25,7 +25,7 @@ declare module "react" {
 
 export function AskYourAiScript() {
   return (
-    <Script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.0.0/ask-your-ai.js" strategy="afterInteractive" />
+    <Script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.1.0/ask-your-ai.js" strategy="afterInteractive" />
   );
 }
 

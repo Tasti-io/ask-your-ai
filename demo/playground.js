@@ -8,7 +8,7 @@
 export {};
 
 /** The CDN tag the snippet points at. Update after a new tag is pushed. */
-const CDN = "https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.0.0/ask-your-ai.js";
+const CDN = "https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.1.0/ask-your-ai.js";
 
 /** @typedef {{ product: string, audience: string, facts: string, site: string, price: string }} Preset */
 /** @type {Record<string, Preset>} */
