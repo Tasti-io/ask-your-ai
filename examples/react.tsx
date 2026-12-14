@@ -1,7 +1,8 @@
 // Next.js / React example. Load the script once (e.g. in app/layout.tsx), then use the tag anywhere.
 import Script from "next/script";
 
-// Lets TypeScript accept <ask-your-ai> in JSX.
+// Lets TypeScript accept <ask-your-ai> in JSX. The same typing ships in ask-your-ai.d.ts at the root of the
+// repository: copy that file into your project instead of this block if you want the full attribute docs.
 declare module "react" {
   namespace JSX {
     interface IntrinsicElements {
@@ -23,7 +24,9 @@ declare module "react" {
 }
 
 export function AskYourAiScript() {
-  return <Script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.0.0/ask-your-ai.js" strategy="afterInteractive" />;
+  return (
+    <Script src="https://cdn.jsdelivr.net/gh/Tasti-io/ask-your-ai@v1.0.0/ask-your-ai.js" strategy="afterInteractive" />
+  );
 }
 
 export function HeroAskAi() {
